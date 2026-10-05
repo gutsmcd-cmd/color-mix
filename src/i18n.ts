@@ -27,7 +27,7 @@ const ja = {
 export type Dict = typeof ja;
 
 const en: Dict = {
-  app: 'Iroawase',
+  app: 'Color Mix',
   hue: 'Base hue',
   generate: 'Generate',
   save: 'Save this palette',
