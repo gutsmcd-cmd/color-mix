@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Color Mix',
         short_name: 'Color Mix',
         description:
-          '5色の配色をつくる。無料・広告なし・ログイン不要・オフライン対応。A Japanese-first palette generator — free, no ads, no login, offline.',
-        lang: 'ja',
+          'A Japanese-first palette generator — free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#6D28D9',
         background_color: '#F5F3FF',
         display: 'standalone',

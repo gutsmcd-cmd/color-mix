@@ -19,7 +19,7 @@ const HARMONIES: Harmony[] = ['random', 'analogous', 'complement', 'triadic', 's
 
 function fresh(): State {
   return {
-    lang: 'ja',
+    lang: 'en',
     hue: 262,
     harmony: 'analogous',
     colors: makePalette('analogous', 262),
@@ -42,7 +42,7 @@ function sanitize(s: State): State {
     ? s.saved.filter((p) => p && typeof p.id === 'string' && typeof p.name === 'string' && Array.isArray(p.colors) && p.colors.length === 5)
     : [];
   return {
-    lang: s.lang === 'en' ? 'en' : 'ja',
+    lang: s.lang === 'ja' ? 'ja' : 'en',
     hue: Number.isFinite(s.hue) ? ((s.hue % 360) + 360) % 360 : base.hue,
     harmony: isHarmony(s.harmony) ? s.harmony : 'analogous',
     colors,
