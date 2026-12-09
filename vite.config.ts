@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/iroawase/',
+        id: '/color-mix/',
         name: 'Color Mix',
         short_name: 'Color Mix',
         description:
